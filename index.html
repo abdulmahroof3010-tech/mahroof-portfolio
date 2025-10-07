@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" type="image/x-icon" href="/img/logo.png">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <script src="index.js"></script>
+<script type="text/javascript"
+        src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js">
+</script>
+<script type="text/javascript">
+   (function(){
+      emailjs.init({
+        publicKey: "tp-835iStCtCKLRr2",
+      });
+   })();
+</script>
+
+</head>
+<body>
+<!-- first page navbar -->
+    <div id="header">
+<div class="container">
+    <nav>
+        <h1 class="logo">Portfolio</h1>
+        <ul id="sidemenu">
+            <li><a href="#">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#project">Project</a></li>
+            <li><a href="#Contact">Contact</a></li>
+           <i class="fa-solid fa-xmark" onclick="closemenu()"></i> 
+        </ul>
+        <i class="fa-solid fa-bars" onclick="openmenu()"></i>
+    </nav>
+   
+    <div class="header-text"> 
+        
+        
+         <p>Web Developer</p>
+        <h1>Hi,I'm <span>Mahroof</span</h1>
+            
+        <img src="/img/img6.jpg" alt="" width="350px">
+
+    </div>
+    
+</div>
+</div>
+
+<!-- about page -->
+
+<div id="about">
+        <div class="container">
+            <div class="row">
+                 <div class="about-col-1">
+                     <img src="/img/img2.jpg" alt="mahroof"  >
+
+                 </div>
+                 <div class="about-col-2">
+                    <h1 class="sub-title">About Me</h1>
+                    <p>Hi, I’m Abdul Rahiman Mahroof, a passionate Web Developer who loves turning ideas into interactive digital experiences. I specialize in creating clean, efficient, and user-friendly websites using modern JavaScript frameworks and tools.</p><br>
+
+                    <p>I’m always curious about learning new technologies and improving my skills to deliver creative and impactful solutions. My goal is to build products that not only work great but also make a difference for users.</p>
+
+                     
+                    <div class="tab-titles">
+                        <p class="tab-links active-link" onclick="opentab('skills')"><b>Skills</b></p>
+                        <p class="tab-links" onclick="opentab('education')"><b>Education</b></p>
+                        
+                    </div>
+                    <div class="tab-contents active-tab" id="skills">
+                        <ul>
+                            <li><span>HTML</span></li>
+                            <li><span>CSS</span></li>
+                            <li><span>JavaScript</span></li>
+                        </ul>
+ 
+
+                    </div>
+
+                     <div class="tab-contents" id="education">
+                        <ul>
+                            <li><span>2025</span><br>Full Stack Training in Bridgeon</li>
+                            <li><span>2022</span><br>BCA from PAFGC Mangalore</li>
+                            <li><span>2020</span><br>Commerce from SAT Manjeshwer</li>
+                        </ul>
+ 
+
+                    </div>
+
+
+                 </div>
+
+            </div>
+
+</div>
+
+</div>
+
+<!-- ---------------Project-------------- -->
+<div id="project">
+      <div class="container">
+        <h1 class="sub-title">My Work</h1>
+        <div class="work-list">
+            <div class="work">
+                <img src="/img/work1.png"  height="300px">
+                <div class="layer">
+                    <h3>Trivago clone website</h3>
+                    <p>A Trivago-inspired hotel booking site showcasing my front-end development skills using HTML and CSS.</p>
+                </div>
+            </div>
+            <div class="work">
+                <img src="/img/work2.png" height="300px">
+                 <div class="layer">
+                    <h3>W3 Navbar</h3>
+                    <p>W3Schools-inspired navbar created with pure HTML and CSS for a clean, responsive layout.</p>
+                </div>
+            </div>
+           
+        </div>
+      </div>
+
+</div>
+
+<!-- --------------contact--------- -->
+
+<div id="Contact">
+    <div class="container">
+        <div class="row">
+            <div class="Contact-left">
+                 <h1 class="sub-title">Contact Me</h1>
+                 <p><i class="fa-solid fa-paper-plane"></i>abdulrahimanmahroof@gamil.com</p>
+                 <p><i class="fa-solid fa-phone"></i>9778363673</p>
+                <div class="social-icons">
+                   <a href="https://www.linkedin.com/in/abdul-rahiman-mahroof-6b8a18383/" target="_blank"><i class="fa-brands fa-square-linkedin"></i></a>
+                   <a href="https://www.instagram.com/m4hroof._?igsh=MXBsbXB2OXJneHJ3" target="_blank"><i class="fa-brands fa-instagram"></i></a>
+                   <a href="https://wa.me/+919778363673" target="_blank"><i class="fa-brands fa-whatsapp"></i></a>
+                   <a href=""><i class="fa-brands fa-github"></i></a>
+                    </div>
+               
+                    <a href="https://drive.google.com/file/d/1PJe5vfjff1NAGA5v4nyFdawNFOvcu7ZM/view?usp=drive_link" target="_blank" download class="btn btn2">Download CV</a>
+
+           
+               </div>
+            <div class="Contact-right">
+                <form >
+                    <input type="text" id="name" name="name" placeholder="Your Name" required>
+                    <input type="email" id="email" name="email" placeholder="Your Email" required>
+                    <textarea name="message" id="message" rows="8" placeholder="Your Message"></textarea>
+                    <button type="submit"  class="btn btn2" onclick="sendMail()">Submit</button>
+                </form>
+                
+            </div>
+       
+  
+</div>
+
+</div>
+    <div class="copyright">
+        <p>Copyright &copy; Mahroof </p>
+    </div>
+
+
+</div>
+
+<script>
+    let tablinks = document.getElementsByClassName("tab-links");
+    let tabcontents=document.getElementsByClassName("tab-contents");
+
+    function opentab(tabname){
+        for(tablink of tablinks){
+            tablink.classList.remove("active-link");
+        }
+         for(tabcontent of tabcontents){
+            tabcontent.classList.remove("active-tab");
+        }
+        event.currentTarget.classList.add("active-link");
+        document.getElementById(tabname).classList.add("active-tab");
+    }
+</script>
+<script>
+     
+     let sidemeu =document.getElementById("sidemenu");
+
+     function openmenu(){
+        sidemeu.style.right="0";
+     }
+     function closemenu(){
+        sidemeu.style.right="-200px";
+     }
+
+     
+</script>
+
+     
+</body>
+</html>
